@@ -1,6 +1,6 @@
 # Renovate SHA-256 GitHub `platformCommit` reproduction
 
-Minimal reproduction for Renovate PR `<PR_URL>`.
+Minimal reproduction for Renovate PR `<https://github.com/renovatebot/renovate/pull/48600>`.
 
 ## Setup
 
